@@ -1,1 +1,13 @@
 .env
+__pycache__/
+*.py[cod]
+build/
+install/
+log/
+gazebo/client-*/
+gazebo/gz-*/
+gazebo/server-*/
+gazebo/ogre.log
+gazebo/gui.ini
+weights/*.pt
+json/
